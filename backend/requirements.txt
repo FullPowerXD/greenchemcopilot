@@ -1,0 +1,20 @@
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+sqlalchemy>=2.0.23
+aiosqlite>=0.19.0
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+pypdf>=3.17.0
+httpx>=0.25.2
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.6
+reportlab>=4.0.8
+numpy>=1.24.0
+# Optional: RDKit - molecular descriptors
+# rdkit-pypi>=2023.9.3
+# Optional: OpenBabel - cheminformatics format conversion
+# openbabel-wheel>=3.1.1
+# Optional: DeepChem - deep learning toxicity prediction
+# deepchem>=2.8.0

@@ -1,0 +1,29 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: greenchen-backend
+    ports:
+      - "8002:8000"
+    volumes:
+      - backend_data:/app/uploads
+      - backend_data:/app/knowledge_docs
+      - backend_data:/app/reports
+      - backend_data:/app/chromadb
+      - ./backend/.env:/app/.env
+    environment:
+      - PORT=8000
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: greenchen-frontend
+    ports:
+      - "3001:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  backend_data:
